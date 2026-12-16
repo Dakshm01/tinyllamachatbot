@@ -1,8 +1,10 @@
+
 # TinyLlama Chatbot
 
 A lightweight chatbot with a web interface, built with Streamlit, LangChain and [TinyLlama-1.1B-Chat](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0). It runs entirely on your own machine, with no API keys and no paid services.
 
-<img width="712" height="918" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/b7fa433d-7ce2-4938-8deb-7c5c6a74a3fa" />
+
+<img width="692" height="918" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/c07c4b7b-1818-4111-b1cb-1edac1f919f4" />
 
 ## Features
 
